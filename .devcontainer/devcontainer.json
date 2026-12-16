@@ -4,7 +4,7 @@
 	"features": {
 		"ghcr.io/mkmba-nz/dev-infra/agent-manager:latest": {},
 		"ghcr.io/devcontainers/features/go:1": {
-			"version": "1.26"
+			"version": "1.27"
 		},
 		"ghcr.io/mkmba-nz/dev-infra/go-proxy:latest": {},
 		"ghcr.io/mkmba-nz/dev-infra/pre-commit:latest": {}
